@@ -1,1 +1,1 @@
-Copyright 2025 StoryWalker
+© 2025 StoryWalker
